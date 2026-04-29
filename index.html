@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <!-- tailwind -->
+     <!-- <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script> -->
+
+    <!-- daisy-ui -->
+     <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+
+
+     <!-- bangla-font -->
+      <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <!-- navigation-bar -->
+     <nav>
+        <div class="navbar bg-base-100 shadow-sm h-21">
+            <div class="navbar-start">
+                <div class="dropdown">
+                    <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" /> </svg>
+                    </div>
+                    <!-- drop-down-ul -->
+                    <ul
+                    tabindex="-1" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow text-[#06603B]">
+                    <li><a>অভিযোগ করুন</a></li>
+                    <li><a>অভিযোগসমূহ দেখুন</a></li>
+                    <li><a>জরূরি সেবা</a></li>
+                    </ul>
+                </div>
+                <a class="btn btn-ghost text-xl text-[#06603B]">নগরকন্ঠ</a>
+            </div>
+            <div class="navbar-center hidden lg:flex">
+                <ul class="menu menu-horizontal px-1 text-[#06603B] font-bold">
+                    <!-- <button class="btn btn-ghost btn-circle"></button> -->
+                    
+                    <li><a>অভিযোগ করুন</a></li>
+                    <li><a>অভিযোগসমূহ দেখুন</a></li>
+                    <li><a>জরূরি সেবা</a></li>
+                </ul>
+            </div>
+            <div class="navbar-end gap-2">
+                <a class="btn text-[#06603B] border-[#06603B]">লগইন</a>
+                <a class="btn bg-[#06603B] text-white">নিবন্ধন</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- main-body -->
+     <main class="">
+        <div class="hero h-[440px] lg:min-h-screen" style="background-image: url(resources/nogorkontho.jpg);">
+            <!-- <div class="hero-overlay"></div> -->
+            <div class="hero-content text-neutral text-center">
+                <div class="max-w-md mt-110 lg:mt-200">
+                    <h1 class="mb-5 text-5xl font-bold">কি খবর তোমাদের!</h1>
+                    <p class="mb-5 text-2xl font-bold">
+                    নিজেরাই ১২ টায় মিটিং ঠিক করলা কিন্তু মিটিংয়ের সময় কাউরে পাইলাম না 😒
+                    </p>
+                    <button class="btn text-white bg-[#06603B] border-none shadow-none">অভিযোগ করুন</button>
+                    <button class="btn text-[#06603B] border-[#06603B] shadow-none">অভিযোগসমূহ দেখুন</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+     <!-- footer -->
+      <footer></footer>
+</body>
+</html>
