@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>নিবন্ধন</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+<nav class="navbar">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html"><span>নগরকন্ঠ</span></a>
+    <div class="nav-links">
+      <a href="index.html">হোম</a>
+      <a href="complaint.html">অভিযোগ</a>
+      <a href="my-complaints.html">আমার অভিযোগ</a>
+      <a href="login.html">লগইন</a>
+      <a class="btn" href="register.html">নিবন্ধন</a>
+    </div>
+  </div>
+</nav>
+<main class="page">
+  <div class="container">
+    <form class="form-card" id="registerForm">
+      <h2>নিবন্ধন করুন</h2>
+      <div class="form-grid">
+        <div class="field"><label>নাম</label><input type="text" placeholder="আপনার নাম" required></div>
+        <div class="field"><label>ইমেইল</label><input type="email" placeholder="example@email.com" required></div>
+        <div class="field"><label>মোবাইল নম্বর</label><input type="tel" placeholder="01XXXXXXXXX" required></div>
+        <div class="field"><label>ঠিকানা</label><input type="text" placeholder="এলাকা, জেলা" required></div>
+        <div class="field"><label>পাসওয়ার্ড</label><input type="password" placeholder="পাসওয়ার্ড" required></div>
+        <div class="field"><label>পাসওয়ার্ড পুনরায় লিখুন</label><input type="password" placeholder="পুনরায় পাসওয়ার্ড" required></div>
+      </div>
+      <button class="btn" type="submit" style="width:100%">নিবন্ধন করুন</button>
+      <p class="form-footer">আগে থেকেই একাউন্ট আছে? <a href="login.html">লগইন করুন</a></p>
+    </form>
+  </div>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

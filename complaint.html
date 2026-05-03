@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>অভিযোগ জমা</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+<nav class="navbar">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html"><span>নগরকন্ঠ</span></a>
+    <div class="nav-links">
+      <a href="index.html">হোম</a>
+      <a href="complaint.html">অভিযোগ</a>
+      <a href="my-complaints.html">আমার অভিযোগ</a>
+      <a href="login.html">লগইন</a>
+      <a class="btn" href="register.html">নিবন্ধন</a>
+    </div>
+  </div>
+</nav>
+<main class="page">
+  <div class="container">
+    <form class="form-card" id="complaintForm" style="max-width:980px">
+      <h2>অভিযোগ করুন</h2>
+      <div class="two-col">
+        <div>
+          <div class="field"><label>অভিযোগের শ্রেণি</label><select required><option value="">নির্বাচন করুন</option><option>রাস্তা</option><option>পানি</option><option>বিদ্যুৎ</option><option>বর্জ্য/পরিষ্কার</option><option>অন্যান্য</option></select></div>
+          <div class="field"><label>অভিযোগের শিরোনাম</label><input type="text" placeholder="যেমন: রাস্তায় গর্ত" required></div>
+          <div class="field"><label>বিস্তারিত বিবরণ</label><textarea placeholder="সমস্যাটি বিস্তারিত লিখুন" required></textarea></div>
+          <div class="field"><label>এলাকা / ঠিকানা</label><input type="text" placeholder="মিরপুর, ঢাকা" required></div>
+        </div>
+        <div>
+          <div class="field"><label>ছবি যুক্ত করুন</label><div class="upload"><input type="file" accept="image/*"><span>ছবি আপলোড করুন</span></div></div>
+          <div class="field"><label>লোকেশন</label><div class="map-box">ম্যাপ/লোকেশন প্রিভিউ</div></div>
+        </div>
+      </div>
+      <button class="btn" type="submit">জমা দিন</button>
+    </form>
+  </div>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

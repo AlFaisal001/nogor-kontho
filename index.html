@@ -1,76 +1,48 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="bn">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-
-    <!-- tailwind -->
-     <!-- <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script> -->
-
-    <!-- daisy-ui -->
-     <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
-     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-
-
-
-     <!-- bangla-font -->
-      <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;600;700&display=swap" rel="stylesheet">
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>নগরকন্ঠ - হোম</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <!-- navigation-bar -->
-     <nav>
-        <div class="navbar bg-base-100 shadow-sm h-21">
-            <div class="navbar-start">
-                <div class="dropdown">
-                    <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
-                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" /> </svg>
-                    </div>
-                    <!-- drop-down-ul -->
-                    <ul
-                    tabindex="-1" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow text-[#06603B]">
-                    <li><a>অভিযোগ করুন</a></li>
-                    <li><a>অভিযোগসমূহ দেখুন</a></li>
-                    <li><a>জরূরি সেবা</a></li>
-                    </ul>
-                </div>
-                <a class="btn btn-ghost text-xl text-[#06603B]">নগরকন্ঠ</a>
-            </div>
-            <div class="navbar-center hidden lg:flex">
-                <ul class="menu menu-horizontal px-1 text-[#06603B] font-bold">
-                    <!-- <button class="btn btn-ghost btn-circle"></button> -->
-                    
-                    <li><a>অভিযোগ করুন</a></li>
-                    <li><a>অভিযোগসমূহ দেখুন</a></li>
-                    <li><a>জরূরি সেবা</a></li>
-                </ul>
-            </div>
-            <div class="navbar-end gap-2">
-                <a class="btn text-[#06603B] border-[#06603B]">লগইন</a>
-                <a class="btn bg-[#06603B] text-white">নিবন্ধন</a>
-            </div>
-        </div>
-    </nav>
-
-    <!-- main-body -->
-     <main class="">
-        <div class="hero  h-[440px] lg:min-h-screen" style="background-image: url(resources/nogorkontho.jpg);">
-            <!-- <div class="hero-overlay"></div> -->
-            <div class="hero-content text-neutral text-center">
-                <div class="max-w-md mt-110 lg:mt-225">
-                    <h1 class="mb-5 text-5xl font-bold">আপনার সমস্যা জানান, <br>সমাধান পান</h1>
-                    <p class="mb-5 text-2xl font-bold">
-                     নাগরিকদের সমস্যা সহজে জানানো এবং দ্রুত সমাধানের জন্য একটি আধুনিক ডিজিটাল প্ল্যাটফর্ম।
-                    </p>
-                    <button class="btn text-white bg-[#06603B] border-none shadow-none">অভিযোগ করুন</button>
-                    <button class="btn text-[#06603B] border-[#06603B] shadow-none">অভিযোগসমূহ দেখুন</button>
-                </div>
-            </div>
-        </div>
-    </main>
-
-     <!-- footer -->
-      <footer></footer>
+<nav class="navbar">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html"><span class="brand-icon "><img src="/assets/NOGORKONTHO-LOGO.jpg" alt=""></span><span>নগরকন্ঠ</span></a>
+    <div class="nav-links">
+      <a href="index.html">হোম</a>
+      <a href="complaint.html">অভিযোগ</a>
+      <a href="my-complaints.html">আমার অভিযোগ</a>
+      <a href="login.html">লগইন</a>
+      <a class="btn" href="register.html">নিবন্ধন</a>
+    </div>
+  </div>
+</nav>
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">ব্যবহারকারী ইন্টারফেস</span>
+      <h1>আপনার সমস্যা জানান, সমাধান পান</h1>
+      <p class="lead">রাস্তা, পানি, বিদ্যুৎ, পরিষ্কার-পরিচ্ছন্নতা বা নাগরিক সেবার যেকোনো সমস্যা সহজে অভিযোগ করুন এবং অগ্রগতি দেখুন।</p>
+      <div class="hero-actions">
+        <a class="btn" href="complaint.html">অভিযোগ করুন</a>
+        <a class="btn btn-outline" href="my-complaints.html">অভিযোগসমূহ দেখুন</a>
+      </div>
+    </div>
+    <img class="hero-img" src="assets/home-illustration.svg" alt="নাগরিক অভিযোগ সেবা ইলাস্ট্রেশন">
+  </div>
+</section>
+<section class="features">
+  <div class="container cards">
+    <div class="card"><div class="icon">📝</div><h3>সহজ অভিযোগ</h3><p>ক্যাটাগরি, ঠিকানা, ছবি এবং বিস্তারিত লিখে দ্রুত অভিযোগ জমা দিন।</p></div>
+    <div class="card"><div class="icon">📍</div><h3>লোকেশন যুক্ত করুন</h3><p>সমস্যার সঠিক জায়গা নির্বাচন করলে সংশ্লিষ্ট কর্মী দ্রুত ব্যবস্থা নিতে পারবেন।</p></div>
+    <div class="card"><div class="icon">✅</div><h3>স্ট্যাটাস ট্র্যাকিং</h3><p>আপনার অভিযোগ চলমান, সমাধান হচ্ছে নাকি বন্ধ হয়েছে—সব দেখতে পারবেন।</p></div>
+  </div>
+</section>
+<footer class="footer">© ২০২৬ নগরকন্ঠ | নাগরিক সমস্যা ব্যবস্থাপনা সিস্টেম</footer>
 </body>
 </html>
+
+<!-- logo waiting -->
+<!-- <span class="brand-icon">নগরকন্ঠ</span> -->
